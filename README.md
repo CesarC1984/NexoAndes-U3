@@ -30,7 +30,7 @@ El despliegue se realizará en Amazon Web Services (AWS) utilizando el módulo d
 ## Resultados esperados  
 Al finalizar el proyecto, se espera que:  
 - La infraestructura de Terraform esté escalable y se adapte a las necesidades del proyecto.  
-- Se tengan fallas manejadas de manera automática mediante mecanismos de auto-reparación.  
+- Las fallas se adminstren de forma automática mediante mecanismos de auto-reparación.  
 
 ---  
 **Fin del documento.**
