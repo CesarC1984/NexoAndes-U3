@@ -48,8 +48,8 @@ resource "aws_security_group" "ec2" {
     security_groups = [aws_security_group.alb.id]
   }
 
-    egress {
-    description = "HTTPS hacia servicios AWS y repositoriosi de ubuntu"
+  egress {
+    description = "HTTPS hacia servicios AWS y repositorios de ubuntu"
     from_port   = 443
     to_port     = 443
     protocol    = "tcp"
@@ -57,7 +57,7 @@ resource "aws_security_group" "ec2" {
   }
 
   tags = {
-    Name      = "na-u2-c50-a02-sg-ec2"
+    Name      = "na-u3-c50-a02-sg-ec2"
     Proyecto  = "NexoAndes"
     Fase      = "U3"
     Alumno    = "a02"

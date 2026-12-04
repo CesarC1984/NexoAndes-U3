@@ -67,7 +67,7 @@ resource "aws_launch_template" "main" {
 
 # Nombre y capacidad del Auto Scaling Group
 resource "aws_autoscaling_group" "main" {
-  name             = var.portal_asg_name 
+  name             = var.portal_asg_name
   min_size         = 2
   max_size         = 4
   desired_capacity = 2

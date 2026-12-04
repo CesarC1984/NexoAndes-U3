@@ -10,7 +10,7 @@ resource "aws_s3_bucket" "portal_control" {
   }
 }
 
-#Establece la privacidad de Bucket
+#Establece los accesos al bucket bloquenado acceso publico
 resource "aws_s3_bucket_public_access_block" "portal_control" {
   bucket = aws_s3_bucket.portal_control.id
 
@@ -20,7 +20,7 @@ resource "aws_s3_bucket_public_access_block" "portal_control" {
   restrict_public_buckets = true
 }
 
-#Estblece el cifrado
+#SSE
 resource "aws_s3_bucket_server_side_encryption_configuration" "portal_control" {
   bucket = aws_s3_bucket.portal_control.id
 

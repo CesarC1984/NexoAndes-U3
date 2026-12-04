@@ -62,5 +62,5 @@ module "compute" {
   target_group_arn      = module.load_balancer.target_group_arn
 
   portal_config_b64 = base64encode(jsonencode(local.portal_u3_config))
-  portal_asg_name = var.portal_asg_name
+  portal_asg_name   = var.portal_asg_name
 }
